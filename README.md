@@ -1,6 +1,8 @@
 # Student Management System
 
-This Java console application enrolls five fictional students in one course. It reports academic performance and earned credits separately. The student with the highest GPA can differ from the student with the most credits.
+Version: 1.0
+
+Course: Object-Oriented Programming
 
 ## Build and run
 
