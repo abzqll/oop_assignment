@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
+        // Create student objects
         Student[] students = new Student[5];
 
         students[0] = new Student("Arman Aliyev", "1001", "BDA");
@@ -26,11 +27,12 @@ public class Main {
 
         System.out.println(course);
         System.out.println("\nSTUDENT RECORDS");
+        // Add students to the course
         for (int i = 0; i < students.length; i++) {
             course.addStudent(students[i], i);
             System.out.println(students[i]);
         }
-
+// Display course statistics
         System.out.println("\n===== COURSE RESULTS =====");
         System.out.println("Average GPA: " + course.courseAverageGPA());
         System.out.println("Total credits: " + totalCredits(students));
