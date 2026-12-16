@@ -31,12 +31,14 @@ public class Main {
             System.out.println(students[i]);
         }
 
-        System.out.println("\nRESULTS");
+        System.out.println("\n===== COURSE RESULTS =====");
         System.out.println("Average GPA: " + course.courseAverageGPA());
-        System.out.println("Most credits: " + course.highestCreditStudent());
-        System.out.println("Highest GPA:  " + getTopStudent(students));
-        System.out.println("Honors students: " + countHonors(students));
         System.out.println("Total credits: " + totalCredits(students));
+        System.out.println("Honors students: " + countHonors(students));
+
+        System.out.println("\n===== BEST STUDENTS =====");
+        System.out.println("Highest GPA: " + getTopStudent(students));
+        System.out.println("Most credits: " + course.highestCreditStudent());
     }
     public static Student getTopStudent(Student[] arr) {
         Student top = null;

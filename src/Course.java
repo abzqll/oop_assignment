@@ -30,7 +30,7 @@ public class Course {
 
         students[index] = s;
     }
-    
+
     public double courseAverageGPA() {
         double sum = 0;
         int count = 0;
