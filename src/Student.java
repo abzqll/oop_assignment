@@ -54,8 +54,8 @@ public class Student {
     }
 
     public void setGpa(double gpa) {
-        if (!(gpa >= 0 && gpa <= 4.0)) {
-            throw new IllegalArgumentException("GPA must be between 0 and 4.");
+        if (gpa < 0 || gpa > 4.0 || Double.isNaN(gpa)) {
+            throw new IllegalArgumentException("Invalid GPA.");
         }
         this.gpa = gpa;
     }
