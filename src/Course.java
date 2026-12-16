@@ -15,14 +15,22 @@ public class Course {
 
     public void addStudent(Student s, int index) {
         if (index < 0 || index >= students.length) {
-            throw new IndexOutOfBoundsException("Invalid student index: " + index);
+            throw new IndexOutOfBoundsException("Invalid index.");
         }
+
         if (s == null) {
             throw new IllegalArgumentException("Student cannot be null.");
         }
+
+        for (int i = 0; i < students.length; i++) {
+            if (students[i] != null && students[i].getId().equals(s.getId())) {
+                throw new IllegalArgumentException("Student already exists.");
+            }
+        }
+
         students[index] = s;
     }
-
+    
     public double courseAverageGPA() {
         double sum = 0;
         int count = 0;
