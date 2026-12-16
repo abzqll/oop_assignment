@@ -34,6 +34,17 @@ This example assumes a 0–4 GPA scale. Invalid grades, negative credits, blank 
 
 The screenshot below captures the sample running in IntelliJ IDEA.
 
-![Student records and results](docs/screenshots/run.webp)
+![Student records and results](docs/screenshots/run.jpg)
 
 The GPA sum is 17.2, giving 17.2 / 5 = 3.44. Arman, Dias and Amina qualify for honors. Credits total 60 + 45 + 70 + 55 + 30 = 260. Dias leads with 70 credits and Amina leads with a GPA of 4.0.
+
+## Reflection
+
+During this assignment, I learned how to create classes, objects,
+constructors and methods in Java. I also learned how to work with
+arrays of objects and use getters and setters.
+
+One of the challenges was understanding how classes interact with
+each other and how to calculate the average GPA. I understood that
+encapsulation helps protect data from invalid changes and makes
+the code easier to understand and maintain.
